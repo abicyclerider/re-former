@@ -1,0 +1,14 @@
+  <h1>Create a New User - Form With (Model-backed)</h1>
+
+  <%= form_with model: @user do |form| %>
+    <%= form.label :username %>
+    <%= form.text_field :username %><br><br>
+
+    <%= form.label :email %>
+    <%= form.email_field :email %><br><br>
+
+    <%= form.label :password %>
+    <%= form.password_field :password %><br><br>
+
+    <%= form.submit "Create User" %>
+  <% end %>

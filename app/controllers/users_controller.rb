@@ -7,6 +7,10 @@ class UsersController < ApplicationController
     @user = User.new
   end
 
+  def new_with_form_with
+    @user = User.new
+  end
+
   def create
     @user = User.new(user_params)
 
