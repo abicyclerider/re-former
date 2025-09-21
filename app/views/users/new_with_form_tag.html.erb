@@ -1,0 +1,15 @@
+ <h1>Create a New User - Form Tag Helpers</h1>
+
+ <%= form_tag users_path do %>
+    <%= label_tag :username %>
+    <%= text_field_tag "user[username]" %><br><br>
+
+    <%= label_tag :email %>
+    <%= email_field_tag "user[email]"%><br><br>
+
+    <%= label_tag :password %>
+    <%= password_field_tag "user[password]" %><br><br>
+
+    <%= submit_tag "Create User" %>
+
+ <% end %>
